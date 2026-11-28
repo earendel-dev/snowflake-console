@@ -1,4 +1,4 @@
-# Snowflake VPN Console
+# Snowflake automation
 
 A small Windows automation tool for running Snowflake through a system VPN tunnel, with connection monitoring and automatic recovery. This is an independent project based on Tor Project Snowflake, not an official Tor Project application.
 
